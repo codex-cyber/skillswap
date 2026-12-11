@@ -1,0 +1,13 @@
+{
+  "name": "skillswap",
+  "version": "1.0.0",
+  "description": "Match with people who teach what you want to learn — and learn what you teach.",
+  "main": "server/server.js",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/server.js",
+    "seed": "node --disable-warning=ExperimentalWarning server/seed.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/server.js"
+  }
+}
